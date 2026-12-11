@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сбережения — Qadam Finance</title>
+  <meta name="description" content="Зачем откладывать деньги, калькулятор цели, советы по накоплению и сравнение: копилка, накопительный счёт или депозит.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">Q</span>
+        <span class="logo-text">Qadam <b>Finance</b></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="abouttemirnator.html">О компании</a></li>
+          <li><a href="budgettemirnator.html">Бюджет</a></li>
+          <li><a class="active" href="savingstemirnator.html">Сбережения</a></li>
+          <li><a href="contacttemirnator.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Главная</a> / Сбережения</p>
+        <span class="eyebrow">Урок 2</span>
+        <h1>Зачем откладывать деньги?</h1>
+        <p class="lead">
+          Копить человек начинает только тогда, когда понимает, зачем.
+          Цель превращает «остатки» в план: ты знаешь сумму, срок и свой следующий шаг.
+        </p>
+      </div>
+    </section>
+
+    <!-- ЗАГОЛОВОК И КАРТИНКА -->
+    <section class="section">
+      <div class="container grid-2">
+        <div class="media">
+          <img src="images/savings.jpg" alt="Банка с монетами и ростком — символ накоплений" width="1184" height="880">
+        </div>
+        <div>
+          <span class="eyebrow">Смысл накоплений</span>
+          <h2>Маленькая сумма каждый месяц меняет результат</h2>
+          <p>
+            Сбережения — это деньги, которые остались после расходов и которые ты сознательно
+            не тратишь. Они дают спокойствие: если телефон сломается или понадобится помощь,
+            у тебя будет своя подушка.
+          </p>
+          <p>
+            Главное — начать с суммы, которая не мешает жить. Даже 5 000 ₸ в месяц
+            через год дают 60 000 ₸. Это уже новая возможность, а не просто «мелочь».
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАЛЬКУЛЯТОР ЦЕЛИ -->
+    <section class="section section--mint" id="calculator">
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow">Инструмент</span>
+          <h2>Калькулятор цели</h2>
+          <p class="lead">
+            Впиши свою цель, её стоимость и сумму, которую можешь откладывать в месяц.
+            Калькулятор покажет, сколько времени нужно. Это новый ресурс, который ты получаешь на сайте.
+          </p>
+        </div>
+
+        <div class="calculator" style="max-width: 760px; margin: 32px auto 0;">
+          <div class="fields">
+            <div class="field">
+              <label for="goal-name">Моя цель</label>
+              <input type="text" id="goal-name" placeholder="Например: ноутбук" maxlength="60">
+            </div>
+            <div class="field">
+              <label for="goal-cost">Стоимость цели, ₸</label>
+              <input type="number" id="goal-cost" placeholder="250000" min="1" step="1000">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="goal-monthly">Сколько откладываю в месяц, ₸</label>
+            <input type="number" id="goal-monthly" placeholder="25000" min="1" step="1000">
+            <span class="hint">Например, 25 000 ₸ — это часть подработки.</span>
+          </div>
+
+          <button class="btn btn--primary" type="button" id="calc-btn">Посчитать</button>
+          <p class="calc-error" id="calc-error" role="alert"></p>
+
+          <div class="calc-result" id="calc-result" role="status" aria-live="polite">
+            <span class="big"><span id="calc-months">0</span> мес.</span>
+            <p class="calc-answer" style="margin: 6px 0 0;"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СОВЕТЫ: маркированный список -->
+    <section class="section">
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow">Советы</span>
+          <h2>Как копить проще</h2>
+        </div>
+        <div class="grid-2" style="margin-top: 28px;">
+          <div>
+            <ul>
+              <li>Откладывай сразу после того, как получил деньги.</li>
+              <li>Держи сбережения отдельно от денег на траты.</li>
+              <li>Ставь цель на 3 месяца — короткие цели легче.</li>
+              <li>Записывай прогресс: видеть рост приятно.</li>
+              <li>Не трогай копилку из-за одной покупки. Подожди 24 часа.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">🎯</div>
+            <h3>Пример</h3>
+            <p class="muted">
+              Ноутбук стоит 250 000 ₸. Если откладывать по 25 000 ₸,
+              понадобится 10 месяцев. Если откладывать по 50 000 ₸ — всего 5 месяцев.
+              Чем больше в месяц, тем быстрее цель.
+            </p>
+            <p class="muted">Проверь это в калькуляторе выше на своих числах.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ТАБЛИЦА СРАВНЕНИЯ -->
+    <section class="section section--mint">
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow">Сравнение</span>
+          <h2>Где хранить сбережения</h2>
+          <p class="lead">У каждого способа есть плюсы и минусы. Выбери тот, что подходит твоей цели.</p>
+        </div>
+
+        <div class="table-wrap" style="margin-top: 28px;">
+          <table>
+            <caption>Копилка, накопительный счёт или депозит</caption>
+            <thead>
+              <tr>
+                <th scope="col">Способ</th>
+                <th scope="col">Плюсы</th>
+                <th scope="col">Минусы</th>
+                <th scope="col">Для чего подходит</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>Копилка дома</b></td>
+                <td>Всегда под рукой, легко начать</td>
+                <td>Деньги не растут, можно легко потратить</td>
+                <td>Первая небольшая цель</td>
+              </tr>
+              <tr>
+                <td><b>Накопительный счёт</b></td>
+                <td>Проценты, отдельно от денег на траты</td>
+                <td>Нужен банк и согласие родителей до 18 лет</td>
+                <td>Цель на 3–12 месяцев</td>
+              </tr>
+              <tr>
+                <td><b>Депозит</b></td>
+                <td>Высокий процент, деньги защищены договором</td>
+                <td>Нельзя забрать раньше срока без потери процентов</td>
+                <td>Крупная цель на год и больше</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- КНОПКИ-СВЯЗКИ С ДРУГИМИ СТРАНИЦАМИ -->
+    <section class="section">
+      <div class="container center">
+        <h2>Что дальше?</h2>
+        <p class="lead">Сначала бюджет, потом накопления. Если остались вопросы — напиши консультанту.</p>
+        <div class="btn-row" style="justify-content: center;">
+          <a class="btn btn--ghost" href="budgettemirnator.html">Вернуться к бюджету</a>
+          <a class="btn btn--primary" href="contacttemirnator.html">Получить бесплатную консультацию</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="index.html">
+          <span class="logo-mark">Q</span>
+          <span class="logo-text">Qadam <b>Finance</b></span>
+        </a>
+        <p class="slogan">Твой шаг к успеху</p>
+        <p>Учим подростков и молодёжь обращаться с деньгами простым языком.</p>
+        <div class="socials">
+          <a href="https://instagram.com/qadam.finance" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://t.me/qadamfinance" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://youtube.com/@qadamfinance" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <div>
+        <h3>Меню</h3>
+        <ul class="footer-menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="abouttemirnator.html">О компании</a></li>
+          <li><a href="budgettemirnator.html">Бюджет</a></li>
+          <li><a href="savingstemirnator.html">Сбережения</a></li>
+          <li><a href="contacttemirnator.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p><a href="mailto:hello@qadamfinance.kz">hello@qadamfinance.kz</a></p>
+        <p><a href="tel:+77001234567">+7 700 123 45 67</a></p>
+        <p>Алматы, ул. Абая, 15</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Qadam Finance. Учебный проект, 9G.</span>
+      <span>Сделано с заботой о твоих деньгах</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

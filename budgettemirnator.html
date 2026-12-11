@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Планирование бюджета — Qadam Finance</title>
+  <meta name="description" content="Как составить бюджет подростку: формула доходов и расходов, правило 50/30/20, пример бюджета на месяц и 5 шагов.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">Q</span>
+        <span class="logo-text">Qadam <b>Finance</b></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="abouttemirnator.html">О компании</a></li>
+          <li><a class="active" href="budgettemirnator.html">Бюджет</a></li>
+          <li><a href="savingstemirnator.html">Сбережения</a></li>
+          <li><a href="contacttemirnator.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Главная</a> / Планирование бюджета</p>
+        <span class="eyebrow">Урок 1</span>
+        <h1>Планирование бюджета</h1>
+        <p class="lead">
+          Бюджет — это план на месяц: сколько денег приходит и куда они уходят.
+          Многие подростки никогда его не составляли. Это проще, чем кажется: нужны только доходы, расходы и немного внимания.
+        </p>
+      </div>
+    </section>
+
+    <!-- ФОРМУЛА С ПРИМЕРАМИ -->
+    <section class="section" id="income">
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow">Формула</span>
+          <h2>Доходы − Расходы = Сбережения</h2>
+          <p class="lead">Пример на месяц для подростка. Если поменять одно число, изменится и результат.</p>
+        </div>
+
+        <div class="formula">
+          <div class="formula-card">
+            <h3>Доходы <span class="formula-icon">+</span></h3>
+            <span class="amount">40 000 ₸</span>
+            <p class="muted">Карманные деньги — 15 000 ₸, подработка — 25 000 ₸.</p>
+          </div>
+          <div class="formula-op" aria-hidden="true">−</div>
+          <div class="formula-card" id="expenses">
+            <h3>Расходы <span class="formula-icon">−</span></h3>
+            <span class="amount">32 000 ₸</span>
+            <p class="muted">Еда, транспорт, связь, развлечения и одежда.</p>
+          </div>
+          <div class="formula-op" aria-hidden="true">=</div>
+          <div class="formula-card">
+            <h3>Сбережения <span class="formula-icon">✓</span></h3>
+            <span class="amount">8 000 ₸</span>
+            <p class="muted">Эти деньги можно отложить на цель.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРАВИЛО 50/30/20 С ДИАГРАММОЙ -->
+    <section class="section section--mint">
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow">Правило</span>
+          <h2>Правило 50/30/20</h2>
+          <p class="lead">Простое правило деления бюджета. На диаграмме доли видно быстрее, чем в тексте.</p>
+        </div>
+
+        <div class="rule-grid" style="margin-top: 32px;">
+          <div class="pie" role="img" aria-label="Диаграмма: 50 процентов нужное, 30 процентов желания, 20 процентов сбережения">
+            <div class="pie-center">
+              100%
+              <small>40 000 ₸</small>
+            </div>
+          </div>
+
+          <ul class="legend">
+            <li>
+              <span class="dot" style="background: var(--teal-800);"></span>
+              <span><b>50% — нужное</b><small>20 000 ₸: еда, транспорт, связь, проезд</small></span>
+              <b>20 000 ₸</b>
+            </li>
+            <li>
+              <span class="dot" style="background: var(--teal-600);"></span>
+              <span><b>30% — желания</b><small>12 000 ₸: кино, игры, сладости, одежда</small></span>
+              <b>12 000 ₸</b>
+            </li>
+            <li>
+              <span class="dot" style="background: var(--green);"></span>
+              <span><b>20% — сбережения</b><small>8 000 ₸: копим на цель</small></span>
+              <b>8 000 ₸</b>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ТАБЛИЦА БЮДЖЕТА -->
+    <section class="section">
+      <div class="container">
+        <div class="center">
+          <span class="eyebrow">Пример</span>
+          <h2>Пример бюджета на месяц</h2>
+          <p class="lead">Таблица сравнивает доходы и расходы по строкам. Видно, откуда берутся сбережения.</p>
+        </div>
+
+        <div class="table-wrap" style="margin-top: 28px;">
+          <table>
+            <caption>Бюджет на месяц — 40 000 ₸</caption>
+            <thead>
+              <tr>
+                <th scope="col">Статья</th>
+                <th scope="col">Тип</th>
+                <th class="num" scope="col">Сумма</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Карманные деньги</td>
+                <td><span class="tag tag--in">Доход</span></td>
+                <td class="num">15 000 ₸</td>
+              </tr>
+              <tr>
+                <td>Подработка</td>
+                <td><span class="tag tag--in">Доход</span></td>
+                <td class="num">25 000 ₸</td>
+              </tr>
+              <tr>
+                <td>Еда</td>
+                <td><span class="tag tag--out">Расход</span></td>
+                <td class="num">− 12 000 ₸</td>
+              </tr>
+              <tr>
+                <td>Транспорт</td>
+                <td><span class="tag tag--out">Расход</span></td>
+                <td class="num">− 6 000 ₸</td>
+              </tr>
+              <tr>
+                <td>Связь и интернет</td>
+                <td><span class="tag tag--out">Расход</span></td>
+                <td class="num">− 4 000 ₸</td>
+              </tr>
+              <tr>
+                <td>Развлечения</td>
+                <td><span class="tag tag--out">Расход</span></td>
+                <td class="num">− 6 000 ₸</td>
+              </tr>
+              <tr>
+                <td>Одежда</td>
+                <td><span class="tag tag--out">Расход</span></td>
+                <td class="num">− 4 000 ₸</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Итого доходы</td>
+                <td class="num">40 000 ₸</td>
+              </tr>
+              <tr>
+                <td colspan="2">Итого расходы</td>
+                <td class="num">− 32 000 ₸</td>
+              </tr>
+              <tr>
+                <td colspan="2">Сбережения</td>
+                <td class="num">8 000 ₸</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 ШАГОВ И КНОПКА ДАЛЬШЕ -->
+    <section class="section section--mint" id="steps">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow">Практика</span>
+          <h2>5 шагов, чтобы составить бюджет</h2>
+          <ol>
+            <li>Посчитай все доходы за месяц: карманные деньги, подработка, подарки.</li>
+            <li>Запиши расходы за прошлый месяц. Можно посмотреть историю в банковском приложении.</li>
+            <li>Раздели расходы на «нужное» и «желания».</li>
+            <li>Проверь по правилу 50/30/20: не уходит ли на желания слишком много.</li>
+            <li>Запиши сбережения отдельной строкой и отложи их сразу.</li>
+          </ol>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="savingstemirnator.html">Дальше: как копить</a>
+            <a class="btn btn--ghost" href="index.html#quiz">Проверить себя тестом</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">💡</div>
+          <h3>Помни о связи</h3>
+          <p class="muted">
+            Доходы и расходы — это объекты, а их суммы — свойства.
+            Поменяй свойство, например уменьши расходы на развлечения,
+            и результат тоже изменится: сбережения станут больше.
+          </p>
+          <p class="muted">
+            Денег всегда ограниченное количество. Задача бюджета — разделить их так,
+            чтобы хватало и на нужное, и на твои цели.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="index.html">
+          <span class="logo-mark">Q</span>
+          <span class="logo-text">Qadam <b>Finance</b></span>
+        </a>
+        <p class="slogan">Твой шаг к успеху</p>
+        <p>Учим подростков и молодёжь обращаться с деньгами простым языком.</p>
+        <div class="socials">
+          <a href="https://instagram.com/qadam.finance" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://t.me/qadamfinance" target="_blank" rel="noopener">Telegram</a>
+          <a href="https://youtube.com/@qadamfinance" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <div>
+        <h3>Меню</h3>
+        <ul class="footer-menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="abouttemirnator.html">О компании</a></li>
+          <li><a href="budgettemirnator.html">Бюджет</a></li>
+          <li><a href="savingstemirnator.html">Сбережения</a></li>
+          <li><a href="contacttemirnator.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p><a href="mailto:hello@qadamfinance.kz">hello@qadamfinance.kz</a></p>
+        <p><a href="tel:+77001234567">+7 700 123 45 67</a></p>
+        <p>Алматы, ул. Абая, 15</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Qadam Finance. Учебный проект, 9G.</span>
+      <span>Сделано с заботой о твоих деньгах</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
