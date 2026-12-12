@@ -330,17 +330,6 @@ li { margin-bottom: 8px; }
   padding: 26px;
 }
 .card h3 { color: var(--teal-800); }
-.card-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 14px;
-  display: grid;
-  place-items: center;
-  background: var(--mint);
-  font-size: 1.4rem;
-  margin-bottom: 14px;
-}
-
 /* Заголовок внутренних страниц */
 .page-hero {
   background: linear-gradient(160deg, #e9fbf6, #f7fcfb);
@@ -474,16 +463,6 @@ tfoot td { font-weight: 800; background: var(--mint); border-bottom: 0; }
 }
 .contact-item { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .contact-item:last-child { border-bottom: 0; }
-.contact-item .ico {
-  width: 42px;
-  height: 42px;
-  flex: 0 0 42px;
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
-  background: var(--mint);
-  font-size: 1.15rem;
-}
 .contact-item small { display: block; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; }
 .contact-item a { font-weight: 700; }
 
