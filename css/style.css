@@ -53,9 +53,19 @@ li { margin-bottom: 6px; }
 }
 
 /* ---- 3. Шапка: логотип и меню. Одинаковая везде ---- */
+/* Строка «Вы здесь» над шапкой, как на эскизах */
+.page-note {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 20px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
 .site-header {
-  background: var(--blue);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  background: #fff;
+  border-bottom: 1px solid var(--line);
 }
 
 .header-inner {
@@ -73,7 +83,7 @@ li { margin-bottom: 6px; }
   gap: 10px;
   font-size: 18px;
   font-weight: 700;
-  color: #fff;
+  color: var(--ink);
   text-decoration: none;
 }
 
@@ -94,11 +104,11 @@ li { margin-bottom: 6px; }
   padding: 8px 12px;
   border-radius: 6px;
   font-size: 15px;
-  color: #fff;
+  color: var(--ink);
   text-decoration: none;
 }
 
-.main-nav a:hover { background: rgba(255, 255, 255, 0.16); }
+.main-nav a:hover { background: var(--panel); }
 
 /* Ссылки в тексте подчёркнуты, в меню и подвале — нет */
 main p a, main li a, .formula-card { text-decoration: none; }
@@ -184,12 +194,15 @@ main p a, main li a, .formula-card { text-decoration: none; }
 
 .values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 
+/* На эскизе иконка и заголовок ценности стоят по центру */
+.values .card { text-align: center; }
+
 .value-icon {
   display: grid;
   place-items: center;
   width: 46px;
   height: 46px;
-  margin-bottom: 12px;
+  margin: 0 auto 12px;
   border-radius: 50%;
   background: #fff;
   color: var(--green);
@@ -361,7 +374,7 @@ tfoot td { font-weight: 700; background: var(--panel); border-bottom: 0; }
 }
 
 /* ---- 11. Команда ---- */
-.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.team { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 
 .member {
   background: var(--panel);
@@ -372,7 +385,8 @@ tfoot td { font-weight: 700; background: var(--panel); border-bottom: 0; }
 }
 
 .member img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
-.member-body { padding: 16px; }
+.member-body { padding: 14px; }
+.member h3 { font-size: 16px; }
 .member h3 { color: var(--ink); }
 .member-role { font-size: 13px; font-weight: 700; color: var(--green); text-transform: uppercase; margin-bottom: 6px; }
 .member p { margin: 0; font-size: 14px; color: var(--muted); }
@@ -403,6 +417,15 @@ tfoot td { font-weight: 700; background: var(--panel); border-bottom: 0; }
   border-top: 1px solid rgba(255, 255, 255, 0.25);
   font-size: 14px;
   color: #cfe3d6;
+}
+
+/* Нижняя строка эскиза: «Самые крутые» и «1M» */
+.footer-brand {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 700;
 }
 
 /* ---- 13. Экран телефона ---- */

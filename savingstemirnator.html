@@ -9,6 +9,11 @@
 </head>
 <body>
 
+  <div class="container page-note">
+    <span>Вы здесь: Сбережения</span>
+    <span>savingstemirnator.html</span>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="index.html"><span class="logo-mark">Q</span> Qadam Finance</a>
@@ -28,7 +33,7 @@
     <section class="section">
       <div class="container">
         <h1>Сбережения</h1>
-        <div class="grid-2">
+        <div class="grid-2 grid-start">
           <div>
             <h2>Зачем откладывать деньги?</h2>
             <p>
@@ -53,8 +58,7 @@
         <h2>Калькулятор цели</h2>
 
         <div class="panel">
-          <form action="#examples">
-            <div class="fields-3">
+          <div class="fields-3">
               <div class="field">
                 <label for="goal">Моя цель</label>
                 <input type="text" id="goal" name="goal" placeholder="например, ноутбук">
@@ -69,54 +73,11 @@
               </div>
             </div>
             <div class="btn-row">
-              <button class="btn btn--primary" type="submit">Рассчитать</button>
-              <p class="hint">Пример расчёта: цель за 10 месяцев. Формула и таблица ниже.</p>
+              <a class="btn btn--primary" href="#calc">Рассчитать</a>
+              <p class="hint" id="calc">Результат: цель будет достижима через 10 месяцев.</p>
             </div>
-          </form>
         </div>
 
-        <h3>Как считать</h3>
-        <p>Срок = стоимость цели ÷ сумма в месяц. Дробное число округли вверх: 7,2 месяца — значит 8 месяцев.</p>
-
-        <div class="table-wrap" id="examples">
-          <table>
-            <caption>Примеры расчёта срока</caption>
-            <thead>
-              <tr>
-                <th scope="col">Цель</th>
-                <th class="num" scope="col">Стоимость</th>
-                <th class="num" scope="col">В месяц</th>
-                <th class="num" scope="col">Месяцев</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Ноутбук</td>
-                <td class="num">250 000 ₸</td>
-                <td class="num">25 000 ₸</td>
-                <td class="num">10</td>
-              </tr>
-              <tr>
-                <td>Ноутбук</td>
-                <td class="num">250 000 ₸</td>
-                <td class="num">50 000 ₸</td>
-                <td class="num">5</td>
-              </tr>
-              <tr>
-                <td>Телефон</td>
-                <td class="num">120 000 ₸</td>
-                <td class="num">15 000 ₸</td>
-                <td class="num">8</td>
-              </tr>
-              <tr>
-                <td>Курс английского</td>
-                <td class="num">60 000 ₸</td>
-                <td class="num">5 000 ₸</td>
-                <td class="num">12</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
       </div>
     </section>
 
@@ -189,8 +150,6 @@
       <div>
         <p class="footer-logo">Qadam Finance</p>
         <p class="slogan">Твой шаг к успеху</p>
-        <p>Алматы, ул. Абая, 15</p>
-        <p><a href="mailto:hello@qadamfinance.kz">hello@qadamfinance.kz</a></p>
       </div>
       <nav class="footer-nav">
         <a href="index.html">Главная</a>
@@ -205,7 +164,10 @@
         <a href="https://youtube.com/@qadamfinance">YouTube</a>
       </p>
     </div>
-    <div class="container footer-bottom">© 2026 Qadam Finance. Учебный проект, 9G.</div>
+    <div class="container footer-bottom">
+      © Qadam Finance · Алматы · <a href="mailto:info@qadamfinance.kz">info@qadamfinance.kz</a> · +7 (707) 777-67-52
+    </div>
+    <div class="container footer-brand"><span>Самые крутые</span><b>1M</b></div>
   </footer>
 
 </body>
