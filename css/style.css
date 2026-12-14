@@ -281,6 +281,18 @@ li { margin-bottom: 8px; }
   padding: 26px;
 }
 .card h3 { color: var(--teal-800); }
+.value-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  background: var(--mint, #e9fbf6);
+  color: var(--teal-800);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
 /* Заголовок внутренних страниц */
 .page-hero {
   background: linear-gradient(160deg, #e9fbf6, #f7fcfb);
