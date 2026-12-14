@@ -4,10 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Сбережения — Qadam Finance</title>
-  <meta name="description" content="Зачем откладывать деньги, калькулятор цели, советы по накоплению и сравнение: копилка, накопительный счёт или депозит.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Зачем откладывать деньги, как посчитать срок цели, советы по накоплению и сравнение: копилка, накопительный счёт или депозит.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,7 +15,6 @@
         <span class="logo-mark">Q</span>
         <span class="logo-text">Qadam <b>Finance</b></span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
       <nav class="main-nav" aria-label="Главное меню">
         <ul>
           <li><a href="index.html">Главная</a></li>
@@ -45,7 +41,7 @@
       </div>
     </section>
 
-    <!-- ЗАГОЛОВОК И КАРТИНКА -->
+    <!-- Картинка и объяснение -->
     <section class="section">
       <div class="container grid-2">
         <div class="media">
@@ -67,55 +63,68 @@
       </div>
     </section>
 
-    <!-- КАЛЬКУЛЯТОР ЦЕЛИ -->
+    <!-- Срок цели: формула и таблица примеров -->
     <section class="section section--mint" id="calculator">
       <div class="container">
         <div class="center">
-          <span class="eyebrow">Инструмент</span>
-          <h2>Калькулятор цели</h2>
+          <span class="eyebrow">Расчёт</span>
+          <h2>Сколько месяцев копить на цель</h2>
           <p class="lead">
-            Впиши свою цель, её стоимость и сумму, которую можешь откладывать в месяц.
-            Калькулятор покажет, сколько времени нужно.
+            Срок = стоимость цели ÷ сумма в месяц. Если получается дробное число,
+            округли его вверх: 7,2 месяца — значит нужно 8 месяцев.
           </p>
         </div>
 
-        <div class="calculator" style="max-width: 760px; margin: 32px auto 0;">
-          <div class="fields">
-            <div class="field">
-              <label for="goal-name">Моя цель</label>
-              <input type="text" id="goal-name" placeholder="Например: ноутбук" maxlength="60">
-            </div>
-            <div class="field">
-              <label for="goal-cost">Стоимость цели, ₸</label>
-              <input type="number" id="goal-cost" placeholder="250000" min="1" step="1000">
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="goal-monthly">Сколько откладываю в месяц, ₸</label>
-            <input type="number" id="goal-monthly" placeholder="25000" min="1" step="1000">
-            <span class="hint">Например, 25 000 ₸ — это часть подработки.</span>
-          </div>
-
-          <button class="btn btn--primary" type="button" id="calc-btn">Посчитать</button>
-          <p class="calc-error" id="calc-error" role="alert"></p>
-
-          <div class="calc-result" id="calc-result" role="status" aria-live="polite">
-            <span class="big"><span id="calc-months">0</span> мес.</span>
-            <p class="calc-answer" style="margin: 6px 0 0;"></p>
-          </div>
+        <div class="table-wrap">
+          <table>
+            <caption>Примеры расчёта срока</caption>
+            <thead>
+              <tr>
+                <th scope="col">Цель</th>
+                <th class="num" scope="col">Стоимость</th>
+                <th class="num" scope="col">В месяц</th>
+                <th class="num" scope="col">Месяцев</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ноутбук</td>
+                <td class="num">250 000 ₸</td>
+                <td class="num">25 000 ₸</td>
+                <td class="num">10</td>
+              </tr>
+              <tr>
+                <td>Ноутбук</td>
+                <td class="num">250 000 ₸</td>
+                <td class="num">50 000 ₸</td>
+                <td class="num">5</td>
+              </tr>
+              <tr>
+                <td>Телефон</td>
+                <td class="num">120 000 ₸</td>
+                <td class="num">15 000 ₸</td>
+                <td class="num">8</td>
+              </tr>
+              <tr>
+                <td>Курс английского</td>
+                <td class="num">60 000 ₸</td>
+                <td class="num">5 000 ₸</td>
+                <td class="num">12</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <!-- СОВЕТЫ: маркированный список -->
+    <!-- Советы: маркированный список -->
     <section class="section">
       <div class="container">
         <div class="center">
           <span class="eyebrow">Советы</span>
           <h2>Как копить проще</h2>
         </div>
-        <div class="grid-2" style="margin-top: 28px;">
+        <div class="grid-2">
           <div>
             <ul>
               <li>Откладывай сразу после того, как получил деньги.</li>
@@ -132,13 +141,13 @@
               понадобится 10 месяцев. Если откладывать по 50 000 ₸ — всего 5 месяцев.
               Чем больше в месяц, тем быстрее цель.
             </p>
-            <p class="muted">Проверь это в калькуляторе выше на своих числах.</p>
+            <p class="muted">Посчитай свою цель так же: стоимость ÷ сумма в месяц.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ТАБЛИЦА СРАВНЕНИЯ -->
+    <!-- Таблица сравнения -->
     <section class="section section--mint">
       <div class="container">
         <div class="center">
@@ -147,7 +156,7 @@
           <p class="lead">У каждого способа есть плюсы и минусы. Выбери тот, что подходит твоей цели.</p>
         </div>
 
-        <div class="table-wrap" style="margin-top: 28px;">
+        <div class="table-wrap">
           <table>
             <caption>Копилка, накопительный счёт или депозит</caption>
             <thead>
@@ -183,12 +192,11 @@
       </div>
     </section>
 
-    <!-- КНОПКИ-СВЯЗКИ С ДРУГИМИ СТРАНИЦАМИ -->
     <section class="section">
       <div class="container center">
         <h2>Что дальше?</h2>
         <p class="lead">Сначала бюджет, потом накопления. Если остались вопросы — напиши консультанту.</p>
-        <div class="btn-row" style="justify-content: center;">
+        <div class="btn-row center">
           <a class="btn btn--ghost" href="budgettemirnator.html">Вернуться к бюджету</a>
           <a class="btn btn--primary" href="contacttemirnator.html">Получить бесплатную консультацию</a>
         </div>
@@ -235,6 +243,5 @@
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
 </body>
 </html>
