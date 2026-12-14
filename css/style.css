@@ -7,17 +7,16 @@
 
 /* ---- 1. Цвета. Меняются в одном месте ---- */
 :root {
-  --blue: #2563eb;           /* синие кнопки */
-  --blue-dark: #1d4ed8;      /* кнопка при наведении */
-  --navy: #1e3a8a;           /* тёмно-синий текст и ссылки */
-  --blue-100: #dbeafe;       /* светлая заливка заголовка таблицы */
-  --sky: #eff6ff;            /* фон чередующихся блоков */
-  --ink: #1e293b;            /* основной текст */
-  --muted: #64748b;          /* серый текст */
-  --line: #dbe4f0;           /* рамки */
-  --bg: #f8fafc;             /* фон страницы */
-  --footer: #1e3a8a;         /* тёмно-синий подвал */
-  --radius: 14px;
+  --blue: #3f86a6;           /* синий фон страниц, как на эскизах */
+  --blue-light: #4a93b3;     /* чуть светлее: полоса раздела */
+  --panel: #e6eef0;          /* светлые блоки и карточки */
+  --panel-2: #f3f8f9;        /* ещё светлее: строки таблиц */
+  --green: #2f6b45;          /* зелёные кнопки и подвал */
+  --green-dark: #245237;     /* зелёная кнопка при наведении */
+  --ink: #1f3a44;            /* тёмный текст внутри светлых блоков */
+  --muted: #5c7480;          /* серый текст внутри блоков */
+  --line: #cddde2;           /* рамки */
+  --radius: 10px;
 }
 
 /* ---- 2. Основа страницы ---- */
@@ -28,8 +27,8 @@ body {
   font-family: "Segoe UI", Arial, sans-serif;
   font-size: 16px;
   line-height: 1.6;
-  color: var(--ink);
-  background: var(--bg);
+  color: #fff;                 /* на синем фоне текст белый */
+  background: var(--blue);
 }
 
 h1, h2, h3 { margin: 0 0 12px; line-height: 1.25; }
@@ -38,8 +37,8 @@ h2 { font-size: 24px; }
 h3 { font-size: 18px; }
 p { margin: 0 0 12px; }
 
-a { color: var(--navy); }
-a:hover { color: var(--blue-dark); }
+a { color: #fff; }
+a:hover { color: #d9e8ee; }
 
 img { display: block; max-width: 100%; height: auto; }
 
@@ -55,8 +54,8 @@ li { margin-bottom: 6px; }
 
 /* ---- 3. Шапка: логотип и меню. Одинаковая везде ---- */
 .site-header {
-  background: #fff;
-  border-bottom: 1px solid var(--line);
+  background: var(--blue);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 .header-inner {
@@ -74,7 +73,7 @@ li { margin-bottom: 6px; }
   gap: 10px;
   font-size: 18px;
   font-weight: 700;
-  color: var(--ink);
+  color: #fff;
   text-decoration: none;
 }
 
@@ -83,9 +82,9 @@ li { margin-bottom: 6px; }
   height: 34px;
   display: grid;
   place-items: center;
-  background: var(--navy);
+  background: var(--green);
   color: #fff;
-  border-radius: 8px;
+  border-radius: 6px;
   font-size: 16px;
 }
 
@@ -93,26 +92,26 @@ li { margin-bottom: 6px; }
 
 .main-nav a {
   padding: 8px 12px;
-  border-radius: 8px;
+  border-radius: 6px;
   font-size: 15px;
-  color: var(--ink);
+  color: #fff;
   text-decoration: none;
 }
 
-.main-nav a:hover { background: var(--sky); }
+.main-nav a:hover { background: rgba(255, 255, 255, 0.16); }
 
 /* Ссылки в тексте подчёркнуты, в меню и подвале — нет */
 main p a, main li a, .formula-card { text-decoration: none; }
 
 /* Активный пункт: страница, на которой человек находится */
-.main-nav a.active { background: var(--blue); color: #fff; }
+.main-nav a.active { background: var(--green); color: #fff; }
 
 /* ---- 4. Кнопки ---- */
 .btn {
   display: inline-block;
   padding: 12px 22px;
   border: 2px solid transparent;
-  border-radius: 8px;
+  border-radius: 6px;
   font-family: inherit;
   font-size: 15px;
   font-weight: 700;
@@ -121,23 +120,29 @@ main p a, main li a, .formula-card { text-decoration: none; }
   cursor: pointer;
 }
 
-.btn--primary { background: var(--blue); color: #fff; }
-.btn--primary:hover { background: var(--blue-dark); color: #fff; }
+.btn--primary { background: var(--green); color: #fff; }
+.btn--primary:hover { background: var(--green-dark); color: #fff; }
 
-.btn--light { background: #fff; color: var(--ink); border-color: var(--line); }
-.btn--light:hover { background: var(--sky); color: var(--ink); }
+.btn--light { background: var(--panel); color: var(--ink); border-color: var(--panel); }
+.btn--light:hover { background: #fff; color: var(--ink); }
 
-.btn--ghost { background: #fff; color: var(--navy); border-color: var(--navy); }
-.btn--ghost:hover { background: var(--blue-100); }
+.btn--ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.7); }
+.btn--ghost:hover { background: #fff; color: var(--ink); border-color: #fff; }
 
-.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+/* На светлом блоке белая рамка не видна — там кнопка зелёная */
+.panel .btn--ghost, .card .btn--ghost { color: var(--green); border-color: var(--green); }
+.panel .btn--ghost:hover, .card .btn--ghost:hover { background: var(--green); color: #fff; }
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 
 /* ---- 5. Разделы страницы ---- */
 .section { padding: 52px 0; }
-.section--sky { background: var(--sky); }
 
-.lead { color: var(--muted); max-width: 70ch; }
-.muted { color: var(--muted); }
+/* Полоса чуть светлее фона, как на эскизах */
+.section--sky { background: var(--blue-light); }
+
+.lead { color: rgba(255, 255, 255, 0.88); max-width: 70ch; }
+.muted { color: rgba(255, 255, 255, 0.75); }
 .center { text-align: center; }
 .center .lead { margin-left: auto; margin-right: auto; }
 
@@ -154,23 +159,33 @@ main p a, main li a, .formula-card { text-decoration: none; }
 /* Две колонки, выровнены по верхнему краю (когда высота разная) */
 .grid-start { align-items: start; }
 
-/* Белая коробка: совет, тест, калькулятор, шаги */
+/* Две колонки одинаковой высоты: блоки тянутся на всю строку */
+.grid-stretch { align-items: stretch; }
+
+/* Светлая коробка: совет, тест, калькулятор, шаги */
 .panel {
-  background: #fff;
-  border: 1px solid var(--line);
+  background: var(--panel);
   border-radius: var(--radius);
   padding: 26px;
+  color: var(--ink);
+  box-shadow: 0 2px 10px rgba(20, 50, 60, 0.10);
 }
+
+.panel h2, .panel h3 { color: var(--ink); }
+.panel .lead, .panel .muted, .panel .hint, .panel p { color: var(--muted); }
+.panel h2, .panel h3, .panel b, .panel strong { color: var(--ink); }
 
 /* ---- 6. Карточки: ценности, формула, команда ---- */
 .card {
-  background: #fff;
-  border: 1px solid var(--line);
+  background: var(--panel);
   border-radius: var(--radius);
   padding: 22px;
+  color: var(--ink);
+  box-shadow: 0 2px 10px rgba(20, 50, 60, 0.10);
 }
 
-.card h3 { color: var(--navy); }
+.card h3 { color: var(--ink); }
+.card p { color: var(--muted); }
 
 .values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 
@@ -180,9 +195,9 @@ main p a, main li a, .formula-card { text-decoration: none; }
   width: 46px;
   height: 46px;
   margin-bottom: 12px;
-  border-radius: 10px;
-  background: var(--sky);
-  color: var(--navy);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--green);
   font-size: 22px;
 }
 
@@ -197,47 +212,51 @@ main p a, main li a, .formula-card { text-decoration: none; }
 
 .formula-card {
   flex: 1 1 220px;
-  background: #fff;
-  border: 1px solid var(--line);
+  background: var(--panel);
   border-radius: var(--radius);
   padding: 22px;
+  color: var(--ink);
+  box-shadow: 0 2px 10px rgba(20, 50, 60, 0.10);
 }
 
-.formula-card h3 { display: flex; justify-content: space-between; align-items: center; }
-.formula-card .amount { display: block; font-size: 24px; font-weight: 700; color: var(--navy); }
-.formula-card .link-more { font-size: 14px; font-weight: 700; }
+.formula-card h3 { display: flex; justify-content: space-between; align-items: center; color: var(--ink); }
+.formula-card .amount { display: block; font-size: 24px; font-weight: 700; color: var(--green); }
+.formula-card .link-more { font-size: 14px; font-weight: 700; color: var(--green); }
+.formula-card .muted { color: var(--muted); }
 
 .formula-icon {
   width: 34px;
   height: 34px;
   display: grid;
   place-items: center;
-  border-radius: 8px;
-  background: var(--sky);
-  color: var(--navy);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--green);
   font-size: 18px;
 }
 
-.formula-op { font-size: 28px; font-weight: 700; color: var(--navy); }
+/* Знаки «−» и «=» между карточками */
+.formula-op { font-size: 28px; font-weight: 700; color: #fff; }
 
 /* ---- 7. Мини-тест и частые вопросы (без JavaScript) ---- */
 .faq details {
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 10px;
+  background: var(--panel-2);
+  border-radius: 6px;
   padding: 12px 16px;
   margin-bottom: 10px;
+  color: var(--ink);
 }
 
-.faq summary { font-weight: 700; cursor: pointer; }
+.faq summary { font-weight: 700; cursor: pointer; color: var(--ink); }
 .faq p { margin: 10px 0 0; color: var(--muted); }
 
 /* ---- 8. Таблицы ---- */
 .table-wrap {
   overflow-x: auto;
-  background: #fff;
-  border: 1px solid var(--line);
+  background: var(--panel-2);
   border-radius: var(--radius);
+  color: var(--ink);
+  box-shadow: 0 2px 10px rgba(20, 50, 60, 0.10);
 }
 
 table { width: 100%; border-collapse: collapse; }
@@ -246,13 +265,14 @@ caption {
   text-align: left;
   font-weight: 700;
   padding: 14px 16px 0;
-  color: var(--navy);
+  color: var(--ink);
 }
 
 th, td { padding: 11px 16px; text-align: left; border-bottom: 1px solid var(--line); }
 
 th {
-  background: var(--blue-100);
+  background: #d8e6ea;
+  color: var(--ink);
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -260,11 +280,11 @@ th {
 
 tbody tr:last-child td { border-bottom: 0; }
 td.num, th.num { text-align: right; white-space: nowrap; }
-tfoot td { font-weight: 700; background: var(--sky); border-bottom: 0; }
+tfoot td { font-weight: 700; background: var(--panel); border-bottom: 0; }
 
 /* Метки «Доход» и «Расход» в таблице бюджета */
 .tag { padding: 2px 9px; border-radius: 10px; font-size: 13px; font-weight: 700; }
-.tag--in { background: #dbeafe; color: #1d4ed8; }
+.tag--in { background: #d6e8dd; color: var(--green); }
 .tag--out { background: #ffe4e6; color: #be123c; }
 
 /* ---- 9. Круговая диаграмма 50/30/20 ---- */
@@ -275,9 +295,9 @@ tfoot td { font-weight: 700; background: var(--sky); border-bottom: 0; }
   height: 150px;
   border-radius: 50%;
   background: conic-gradient(
-    var(--navy) 0 50%,
-    #3b82f6 50% 80%,
-    #60a5fa 80% 100%
+    var(--green) 0 50%,
+    #6fa88a 50% 80%,
+    #b3d3c0 80% 100%
   );
   display: grid;
   place-items: center;
@@ -290,19 +310,19 @@ tfoot td { font-weight: 700; background: var(--sky); border-bottom: 0; }
   width: 84px;
   height: 84px;
   border-radius: 50%;
-  background: #fff;
+  background: var(--panel);
 }
 
-.pie-center { position: relative; font-weight: 700; font-size: 14px; color: var(--navy); }
+.pie-center { position: relative; font-weight: 700; font-size: 14px; color: var(--ink); }
 
 .legend { list-style: none; padding: 0; margin: 0; }
-.legend li { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.legend li { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; color: var(--ink); }
 .legend .dot { width: 14px; height: 14px; border-radius: 4px; flex: none; }
 .legend small { display: block; color: var(--muted); font-size: 13px; }
 
 /* ---- 10. Формы: калькулятор на «Сбережениях» и форма на «Контактах» ---- */
 .field { margin-bottom: 14px; }
-.field label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 4px; }
+.field label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 4px; color: var(--ink); }
 
 .field input,
 .field select,
@@ -314,13 +334,13 @@ tfoot td { font-weight: 700; background: var(--sky); border-bottom: 0; }
   color: var(--ink);
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 6px;
 }
 
 .field textarea { min-height: 110px; }
 .field input:focus,
 .field select:focus,
-.field textarea:focus { border-color: var(--navy); outline: none; }
+.field textarea:focus { border-color: var(--green); outline: none; }
 
 .hint { font-size: 13px; color: var(--muted); }
 
@@ -332,32 +352,41 @@ tfoot td { font-weight: 700; background: var(--sky); border-bottom: 0; }
 
 .contact-item { margin-bottom: 14px; }
 .contact-item small { display: block; font-size: 13px; color: var(--muted); }
+.contact-item p { margin: 0; color: var(--ink); }
+.contact-item a { color: var(--green); font-weight: 700; }
+
+.map { overflow: hidden; }
 
 .map iframe {
+  display: block;
   width: 100%;
+  min-width: 100%;
   height: 260px;
-  border: 1px solid var(--line);
+  border: 0;
   border-radius: var(--radius);
+  margin-top: 16px;
 }
 
 /* ---- 11. Команда ---- */
 .team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 
 .member {
-  background: #fff;
-  border: 1px solid var(--line);
+  background: var(--panel);
   border-radius: var(--radius);
   overflow: hidden;
+  color: var(--ink);
+  box-shadow: 0 2px 10px rgba(20, 50, 60, 0.10);
 }
 
 .member img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
 .member-body { padding: 16px; }
-.member-role { font-size: 13px; font-weight: 700; color: var(--navy); text-transform: uppercase; margin-bottom: 6px; }
+.member h3 { color: var(--ink); }
+.member-role { font-size: 13px; font-weight: 700; color: var(--green); text-transform: uppercase; margin-bottom: 6px; }
 .member p { margin: 0; font-size: 14px; color: var(--muted); }
 
 /* ---- 12. Подвал: одна строка, одинаковый везде ---- */
 .site-footer {
-  background: var(--footer);
+  background: var(--green);
   color: #fff;
   padding: 32px 0 24px;
   margin-top: 40px;
@@ -369,7 +398,7 @@ tfoot td { font-weight: 700; background: var(--sky); border-bottom: 0; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
 
 .footer-logo { font-size: 18px; font-weight: 700; margin: 0 0 2px; }
-.slogan { color: #dbeafe; margin: 0 0 8px; }
+.slogan { color: #cfe3d6; margin: 0 0 8px; }
 
 .footer-nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 15px; }
 
@@ -378,9 +407,9 @@ tfoot td { font-weight: 700; background: var(--sky); border-bottom: 0; }
 .footer-bottom {
   margin-top: 24px;
   padding-top: 14px;
-  border-top: 1px solid #3b5bab;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
   font-size: 14px;
-  color: #dbeafe;
+  color: #cfe3d6;
 }
 
 /* ---- 13. Экран телефона ---- */
