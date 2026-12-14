@@ -7,16 +7,16 @@
 
 /* ---- 1. Цвета. Меняются в одном месте ---- */
 :root {
-  --green: #22c55e;          /* зелёные кнопки */
-  --green-dark: #16a34a;     /* кнопка при наведении */
-  --teal-800: #115e59;       /* тёмно-бирюзовый текст и ссылки */
-  --teal-100: #d7f4ee;       /* светлая заливка заголовка таблицы */
-  --mint: #f1f7f6;           /* фон чередующихся блоков */
-  --ink: #1f2a2a;            /* основной текст */
-  --muted: #5b6b6a;          /* серый текст */
-  --line: #dbe5e3;           /* рамки */
-  --bg: #f7faf9;             /* фон страницы */
-  --footer: #2f5a44;         /* тёмно-зелёный подвал */
+  --blue: #2563eb;           /* синие кнопки */
+  --blue-dark: #1d4ed8;      /* кнопка при наведении */
+  --navy: #1e3a8a;           /* тёмно-синий текст и ссылки */
+  --blue-100: #dbeafe;       /* светлая заливка заголовка таблицы */
+  --sky: #eff6ff;            /* фон чередующихся блоков */
+  --ink: #1e293b;            /* основной текст */
+  --muted: #64748b;          /* серый текст */
+  --line: #dbe4f0;           /* рамки */
+  --bg: #f8fafc;             /* фон страницы */
+  --footer: #1e3a8a;         /* тёмно-синий подвал */
   --radius: 14px;
 }
 
@@ -38,8 +38,8 @@ h2 { font-size: 24px; }
 h3 { font-size: 18px; }
 p { margin: 0 0 12px; }
 
-a { color: var(--teal-800); }
-a:hover { color: var(--green-dark); }
+a { color: var(--navy); }
+a:hover { color: var(--blue-dark); }
 
 img { display: block; max-width: 100%; height: auto; }
 
@@ -83,7 +83,7 @@ li { margin-bottom: 6px; }
   height: 34px;
   display: grid;
   place-items: center;
-  background: var(--teal-800);
+  background: var(--navy);
   color: #fff;
   border-radius: 8px;
   font-size: 16px;
@@ -99,13 +99,13 @@ li { margin-bottom: 6px; }
   text-decoration: none;
 }
 
-.main-nav a:hover { background: var(--mint); }
+.main-nav a:hover { background: var(--sky); }
 
 /* Ссылки в тексте подчёркнуты, в меню и подвале — нет */
 main p a, main li a, .formula-card { text-decoration: none; }
 
 /* Активный пункт: страница, на которой человек находится */
-.main-nav a.active { background: var(--green); color: #fff; }
+.main-nav a.active { background: var(--blue); color: #fff; }
 
 /* ---- 4. Кнопки ---- */
 .btn {
@@ -121,20 +121,20 @@ main p a, main li a, .formula-card { text-decoration: none; }
   cursor: pointer;
 }
 
-.btn--primary { background: var(--green); color: #fff; }
-.btn--primary:hover { background: var(--green-dark); color: #fff; }
+.btn--primary { background: var(--blue); color: #fff; }
+.btn--primary:hover { background: var(--blue-dark); color: #fff; }
 
 .btn--light { background: #fff; color: var(--ink); border-color: var(--line); }
-.btn--light:hover { background: var(--mint); color: var(--ink); }
+.btn--light:hover { background: var(--sky); color: var(--ink); }
 
-.btn--ghost { background: #fff; color: var(--teal-800); border-color: var(--teal-800); }
-.btn--ghost:hover { background: var(--teal-100); }
+.btn--ghost { background: #fff; color: var(--navy); border-color: var(--navy); }
+.btn--ghost:hover { background: var(--blue-100); }
 
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---- 5. Разделы страницы ---- */
 .section { padding: 52px 0; }
-.section--mint { background: var(--mint); }
+.section--sky { background: var(--sky); }
 
 .lead { color: var(--muted); max-width: 70ch; }
 .muted { color: var(--muted); }
@@ -170,7 +170,7 @@ main p a, main li a, .formula-card { text-decoration: none; }
   padding: 22px;
 }
 
-.card h3 { color: var(--teal-800); }
+.card h3 { color: var(--navy); }
 
 .values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 
@@ -181,8 +181,8 @@ main p a, main li a, .formula-card { text-decoration: none; }
   height: 46px;
   margin-bottom: 12px;
   border-radius: 10px;
-  background: var(--mint);
-  color: var(--teal-800);
+  background: var(--sky);
+  color: var(--navy);
   font-size: 22px;
 }
 
@@ -204,7 +204,7 @@ main p a, main li a, .formula-card { text-decoration: none; }
 }
 
 .formula-card h3 { display: flex; justify-content: space-between; align-items: center; }
-.formula-card .amount { display: block; font-size: 24px; font-weight: 700; color: var(--teal-800); }
+.formula-card .amount { display: block; font-size: 24px; font-weight: 700; color: var(--navy); }
 .formula-card .link-more { font-size: 14px; font-weight: 700; }
 
 .formula-icon {
@@ -213,12 +213,12 @@ main p a, main li a, .formula-card { text-decoration: none; }
   display: grid;
   place-items: center;
   border-radius: 8px;
-  background: var(--mint);
-  color: var(--teal-800);
+  background: var(--sky);
+  color: var(--navy);
   font-size: 18px;
 }
 
-.formula-op { font-size: 28px; font-weight: 700; color: var(--teal-800); }
+.formula-op { font-size: 28px; font-weight: 700; color: var(--navy); }
 
 /* ---- 7. Мини-тест и частые вопросы (без JavaScript) ---- */
 .faq details {
@@ -246,13 +246,13 @@ caption {
   text-align: left;
   font-weight: 700;
   padding: 14px 16px 0;
-  color: var(--teal-800);
+  color: var(--navy);
 }
 
 th, td { padding: 11px 16px; text-align: left; border-bottom: 1px solid var(--line); }
 
 th {
-  background: var(--teal-100);
+  background: var(--blue-100);
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -260,11 +260,11 @@ th {
 
 tbody tr:last-child td { border-bottom: 0; }
 td.num, th.num { text-align: right; white-space: nowrap; }
-tfoot td { font-weight: 700; background: var(--mint); border-bottom: 0; }
+tfoot td { font-weight: 700; background: var(--sky); border-bottom: 0; }
 
 /* Метки «Доход» и «Расход» в таблице бюджета */
 .tag { padding: 2px 9px; border-radius: 10px; font-size: 13px; font-weight: 700; }
-.tag--in { background: #dcfce7; color: #15803d; }
+.tag--in { background: #dbeafe; color: #1d4ed8; }
 .tag--out { background: #ffe4e6; color: #be123c; }
 
 /* ---- 9. Круговая диаграмма 50/30/20 ---- */
@@ -275,9 +275,9 @@ tfoot td { font-weight: 700; background: var(--mint); border-bottom: 0; }
   height: 150px;
   border-radius: 50%;
   background: conic-gradient(
-    var(--teal-800) 0 50%,
-    #4f9d8f 50% 80%,
-    var(--green) 80% 100%
+    var(--navy) 0 50%,
+    #3b82f6 50% 80%,
+    #60a5fa 80% 100%
   );
   display: grid;
   place-items: center;
@@ -293,7 +293,7 @@ tfoot td { font-weight: 700; background: var(--mint); border-bottom: 0; }
   background: #fff;
 }
 
-.pie-center { position: relative; font-weight: 700; font-size: 14px; color: var(--teal-800); }
+.pie-center { position: relative; font-weight: 700; font-size: 14px; color: var(--navy); }
 
 .legend { list-style: none; padding: 0; margin: 0; }
 .legend li { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
@@ -320,7 +320,7 @@ tfoot td { font-weight: 700; background: var(--mint); border-bottom: 0; }
 .field textarea { min-height: 110px; }
 .field input:focus,
 .field select:focus,
-.field textarea:focus { border-color: var(--teal-800); outline: none; }
+.field textarea:focus { border-color: var(--navy); outline: none; }
 
 .hint { font-size: 13px; color: var(--muted); }
 
@@ -352,7 +352,7 @@ tfoot td { font-weight: 700; background: var(--mint); border-bottom: 0; }
 
 .member img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
 .member-body { padding: 16px; }
-.member-role { font-size: 13px; font-weight: 700; color: var(--teal-800); text-transform: uppercase; margin-bottom: 6px; }
+.member-role { font-size: 13px; font-weight: 700; color: var(--navy); text-transform: uppercase; margin-bottom: 6px; }
 .member p { margin: 0; font-size: 14px; color: var(--muted); }
 
 /* ---- 12. Подвал: одна строка, одинаковый везде ---- */
@@ -369,7 +369,7 @@ tfoot td { font-weight: 700; background: var(--mint); border-bottom: 0; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
 
 .footer-logo { font-size: 18px; font-weight: 700; margin: 0 0 2px; }
-.slogan { color: #cfe3d6; margin: 0 0 8px; }
+.slogan { color: #dbeafe; margin: 0 0 8px; }
 
 .footer-nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 15px; }
 
@@ -378,9 +378,9 @@ tfoot td { font-weight: 700; background: var(--mint); border-bottom: 0; }
 .footer-bottom {
   margin-top: 24px;
   padding-top: 14px;
-  border-top: 1px solid #4c7460;
+  border-top: 1px solid #3b5bab;
   font-size: 14px;
-  color: #cfe3d6;
+  color: #dbeafe;
 }
 
 /* ---- 13. Экран телефона ---- */
