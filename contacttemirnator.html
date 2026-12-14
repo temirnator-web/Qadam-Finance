@@ -4,56 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Контакты — Qadam Finance</title>
-  <meta name="description" content="Свяжитесь с Qadam Finance: форма вопроса консультанту, почта, телефон, адрес офиса и частые вопросы.">
+  <meta name="description" content="Форма вопроса консультанту, почта, телефон, адрес офиса, карта и частые вопросы.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html">
-        <span class="logo-mark">Q</span>
-        <span class="logo-text">Qadam <b>Finance</b></span>
-      </a>
-      <nav class="main-nav" aria-label="Главное меню">
-        <ul>
-          <li><a href="index.html">Главная</a></li>
-          <li><a href="abouttemirnator.html">О компании</a></li>
-          <li><a href="budgettemirnator.html">Бюджет</a></li>
-          <li><a href="savingstemirnator.html">Сбережения</a></li>
-          <li><a class="active" href="contacttemirnator.html">Контакты</a></li>
-        </ul>
+      <a class="logo" href="index.html"><span class="logo-mark">Q</span> Qadam Finance</a>
+      <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="abouttemirnator.html">О компании</a>
+        <a href="budgettemirnator.html">Бюджет</a>
+        <a href="savingstemirnator.html">Сбережения</a>
+        <a class="active" href="contacttemirnator.html">Контакты</a>
       </nav>
     </div>
   </header>
 
   <main>
 
-    <section class="page-hero">
+    <!-- 2. Заголовок -->
+    <section class="section">
       <div class="container">
-        <p class="breadcrumb"><a href="index.html">Главная</a> / Контакты</p>
-        <span class="eyebrow">Мы на связи</span>
         <h1>Свяжитесь с нами</h1>
-        <p class="lead">
-          Задай вопрос о бюджете, сбережениях или нашем курсе.
-          Ответит наш консультант.
-        </p>
+        <p class="lead">Задай вопрос о бюджете, сбережениях или нашем курсе. Ответит консультант.</p>
       </div>
     </section>
 
-    <!-- ФОРМА И КОНТАКТЫ -->
-    <section class="section">
+    <!-- 3, 4 и 5. Форма, контакты и карта -->
+    <section class="section section--mint">
       <div class="container contact-grid">
 
-        <div class="contact-card">
-          <span class="eyebrow">Форма вопроса</span>
-          <h2>Написать консультанту</h2>
-          <p class="muted">Заполни поля. Тема помогает сразу направить вопрос нужному человеку.</p>
+        <div class="panel">
+          <h2>Задать вопрос консультанту</h2>
 
           <form action="mailto:hello@qadamfinance.kz" method="post" enctype="text/plain">
             <div class="field">
               <label for="name">Имя</label>
-              <input type="text" id="name" name="name" placeholder="Как к тебе обращаться" minlength="2" required>
+              <input type="text" id="name" name="name" placeholder="Как к тебе обращаться" required>
             </div>
 
             <div class="field">
@@ -72,108 +61,67 @@
 
             <div class="field">
               <label for="message">Сообщение</label>
-              <textarea id="message" name="message" placeholder="Напиши свой вопрос" minlength="10" required></textarea>
+              <textarea id="message" name="message" placeholder="Напиши свой вопрос" required></textarea>
             </div>
 
-            <button class="btn btn--primary" type="submit">Отправить вопрос</button>
-            <p class="hint">Кнопка откроет твою почтовую программу с готовым письмом.</p>
+            <button class="btn btn--primary" type="submit">Отправить</button>
+            <p class="hint">Кнопка откроет почтовую программу с готовым письмом.</p>
           </form>
         </div>
 
         <div>
-          <div class="contact-card">
-            <span class="eyebrow">Контакты</span>
-            <h2>Как нас найти</h2>
+          <div class="panel">
+            <h2>Контактная информация</h2>
 
             <div class="contact-item">
-              <div>
-                <small>Почта</small>
-                <a href="mailto:hello@qadamfinance.kz">hello@qadamfinance.kz</a>
-                <p class="muted" style="margin:0; font-size:0.85rem;">Ссылка mailto откроет почтовую программу.</p>
-              </div>
+              <small>Адрес</small>
+              <p>Алматы, ул. Абая, 15, 3 этаж</p>
             </div>
 
             <div class="contact-item">
-              <div>
-                <small>Телефон</small>
-                <a href="tel:+77001234567">+7 700 123 45 67</a>
-              </div>
+              <small>Телефон</small>
+              <p><a href="tel:+77001234567">+7 700 123 45 67</a></p>
             </div>
 
             <div class="contact-item">
-              <div>
-                <small>Офис</small>
-                <p style="margin:0; font-weight:700;">Алматы, ул. Абая, 15, 3 этаж</p>
-                <p class="muted" style="margin:0; font-size:0.85rem;">Пн–Пт, 10:00–19:00</p>
-              </div>
+              <small>E-mail</small>
+              <p><a href="mailto:hello@qadamfinance.kz">hello@qadamfinance.kz</a></p>
             </div>
 
             <div class="contact-item">
-              <div>
-                <small>Соцсети</small>
-                <p style="margin:0;">
-                  <a href="https://instagram.com/qadam.finance" target="_blank" rel="noopener">Instagram</a> ·
-                  <a href="https://t.me/qadamfinance" target="_blank" rel="noopener">Telegram</a> ·
-                  <a href="https://youtube.com/@qadamfinance" target="_blank" rel="noopener">YouTube</a>
-                </p>
-              </div>
+              <small>Время работы</small>
+              <p>Пн–Пт, 10:00–19:00</p>
             </div>
           </div>
 
-          <!-- КАРТА -->
           <div class="map">
             <iframe
               title="Карта офиса Qadam Finance в Алматы"
               src="https://www.openstreetmap.org/export/embed.html?bbox=76.9250%2C43.2340%2C76.9650%2C43.2540&amp;layer=mapnik&amp;marker=43.2440%2C76.9450"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"></iframe>
+              loading="lazy"></iframe>
           </div>
         </div>
 
       </div>
     </section>
 
-    <!-- ЧАСТЫЕ ВОПРОСЫ -->
-    <section class="section section--mint" id="faq">
+    <!-- 6. Частые вопросы: ответ открывается по клику -->
+    <section class="section">
       <div class="container">
-        <div class="center">
-          <span class="eyebrow">FAQ</span>
-          <h2>Частые вопросы</h2>
-          <p class="lead">Нажми на вопрос — ответ откроется. Если твоего вопроса нет, напиши через форму.</p>
-        </div>
-
-        <div class="faq" style="margin-top: 28px;">
-          <details open>
+        <h2>Частые вопросы</h2>
+        <div class="faq">
+          <details>
             <summary>Сколько стоит консультация?</summary>
             <p>Первая консультация бесплатная. На ней мы разбираем бюджет и ставим первую цель.</p>
           </details>
           <details>
-            <summary>Мне 14 лет. Можно заниматься?</summary>
-            <p>Да. Наши материалы рассчитаны на подростков с 13 лет. Для банковских счетов нужно согласие родителей.</p>
+            <summary>С какого возраста можно учиться?</summary>
+            <p>С 13 лет. Для банковского счёта нужно согласие родителей.</p>
           </details>
           <details>
-            <summary>Нужно ли знать математику?</summary>
-            <p>Нет. Достаточно сложения и вычитания. На странице «Сбережения» есть формула и таблица с примерами.</p>
+            <summary>Можно ли не указывать телефон?</summary>
+            <p>Да. Достаточно имени и e-mail. Телефон нужен только для срочной связи.</p>
           </details>
-          <details>
-            <summary>Куда приходят ответы?</summary>
-            <p>На e-mail, который ты указал в форме. Обычно мы отвечаем в течение одного рабочего дня.</p>
-          </details>
-          <details>
-            <summary>Вы даёте советы по инвестициям?</summary>
-            <p>Мы объясняем основы и риски, но не даём индивидуальных инвестиционных рекомендаций.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container center">
-        <h2>Ещё не составил бюджет?</h2>
-        <p class="lead">Начни с простого шага — это займёт 15 минут.</p>
-        <div class="btn-row" style="justify-content: center;">
-          <a class="btn btn--primary" href="budgettemirnator.html">Перейти к бюджету</a>
-          <a class="btn btn--ghost" href="abouttemirnator.html">О компании</a>
         </div>
       </div>
     </section>
@@ -181,41 +129,27 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
+    <div class="container footer-inner">
       <div>
-        <a class="logo" href="index.html">
-          <span class="logo-mark">Q</span>
-          <span class="logo-text">Qadam <b>Finance</b></span>
-        </a>
+        <p class="footer-logo">Qadam Finance</p>
         <p class="slogan">Твой шаг к успеху</p>
-        <p>Учим подростков и молодёжь обращаться с деньгами простым языком.</p>
-        <div class="socials">
-          <a href="https://instagram.com/qadam.finance" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://t.me/qadamfinance" target="_blank" rel="noopener">Telegram</a>
-          <a href="https://youtube.com/@qadamfinance" target="_blank" rel="noopener">YouTube</a>
-        </div>
-      </div>
-      <div>
-        <h3>Меню</h3>
-        <ul class="footer-menu">
-          <li><a href="index.html">Главная</a></li>
-          <li><a href="abouttemirnator.html">О компании</a></li>
-          <li><a href="budgettemirnator.html">Бюджет</a></li>
-          <li><a href="savingstemirnator.html">Сбережения</a></li>
-          <li><a href="contacttemirnator.html">Контакты</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Контакты</h3>
-        <p><a href="mailto:hello@qadamfinance.kz">hello@qadamfinance.kz</a></p>
-        <p><a href="tel:+77001234567">+7 700 123 45 67</a></p>
         <p>Алматы, ул. Абая, 15</p>
+        <p><a href="mailto:hello@qadamfinance.kz">hello@qadamfinance.kz</a></p>
       </div>
+      <nav class="footer-nav">
+        <a href="index.html">Главная</a>
+        <a href="abouttemirnator.html">О компании</a>
+        <a href="budgettemirnator.html">Бюджет</a>
+        <a href="savingstemirnator.html">Сбережения</a>
+        <a href="contacttemirnator.html">Контакты</a>
+      </nav>
+      <p class="footer-social">
+        <a href="https://instagram.com/qadam.finance">Instagram</a>
+        <a href="https://t.me/qadamfinance">Telegram</a>
+        <a href="https://youtube.com/@qadamfinance">YouTube</a>
+      </p>
     </div>
-    <div class="container footer-bottom">
-      <span>© 2026 Qadam Finance. Учебный проект, 9G.</span>
-      <span>Сделано с заботой о твоих деньгах</span>
-    </div>
+    <div class="container footer-bottom">© 2026 Qadam Finance. Учебный проект, 9G.</div>
   </footer>
 
 </body>

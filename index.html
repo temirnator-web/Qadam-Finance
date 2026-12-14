@@ -4,200 +4,155 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Qadam Finance — финансовая грамотность для подростков</title>
-  <meta name="description" content="Qadam Finance учит подростков и молодёжь планировать бюджет, копить и понимать деньги.">
+  <meta name="description" content="Qadam Finance учит подростков планировать бюджет, копить и понимать деньги.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Шапка: логотип и меню. Активный пункт выделен зелёным. -->
+  <!-- Шапка: логотип и меню. Класс active показывает текущую страницу. -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="index.html">
-        <span class="logo-mark">Q</span>
-        <span class="logo-text">Qadam <b>Finance</b></span>
-      </a>
-      <nav class="main-nav" aria-label="Главное меню">
-        <ul>
-          <li><a class="active" href="index.html">Главная</a></li>
-          <li><a href="abouttemirnator.html">О компании</a></li>
-          <li><a href="budgettemirnator.html">Бюджет</a></li>
-          <li><a href="savingstemirnator.html">Сбережения</a></li>
-          <li><a href="contacttemirnator.html">Контакты</a></li>
-        </ul>
+      <a class="logo" href="index.html"><span class="logo-mark">Q</span> Qadam Finance</a>
+      <nav class="main-nav">
+        <a class="active" href="index.html">Главная</a>
+        <a href="abouttemirnator.html">О компании</a>
+        <a href="budgettemirnator.html">Бюджет</a>
+        <a href="savingstemirnator.html">Сбережения</a>
+        <a href="contacttemirnator.html">Контакты</a>
       </nav>
     </div>
   </header>
 
   <main>
 
-    <!-- Баннер: главная идея и две кнопки -->
-    <section class="hero">
-      <div class="container hero-grid">
+    <!-- 2. Баннер: заголовок, текст и две кнопки -->
+    <section class="section">
+      <div class="container grid-2">
         <div>
-          <span class="eyebrow">Qadam Finance · финансовая грамотность</span>
           <h1>Qadam: каждый шаг к финансовой грамотности</h1>
           <p class="lead">
             «Qadam» по-казахски значит «шаг». Научиться обращаться с деньгами сразу нельзя:
-            это происходит постепенно. Мы объясняем доходы, расходы и сбережения простым языком.
+            это происходит постепенно.
+          </p>
+          <p class="lead">
+            Мы объясняем доходы, расходы и сбережения простым языком и без сложных терминов.
           </p>
           <div class="btn-row">
             <a class="btn btn--primary" href="budgettemirnator.html">Составить первый бюджет</a>
-            <a class="btn btn--ghost" href="abouttemirnator.html">Узнать о нас</a>
+            <a class="btn btn--light" href="abouttemirnator.html">О нас</a>
           </div>
         </div>
-        <div class="hero-media">
-          <img src="images/hero.jpg" alt="Трое молодых людей обсуждают бюджет за ноутбуками" width="1200" height="800">
-          <div class="hero-badge">
-            Первый бюджет за 15 минут
-            <b>5 простых шагов</b>
-          </div>
+        <div class="media">
+          <img src="images/hero.jpg" alt="Трое молодых людей обсуждают бюджет" width="1200" height="800">
         </div>
       </div>
     </section>
 
-    <!-- Формула: карточки «Доходы − Расходы = Сбережения» -->
-    <section class="section">
+    <!-- 3. Формула: три карточки и ссылки на другие страницы -->
+    <section class="section section--mint">
       <div class="container">
-        <div class="center">
-          <span class="eyebrow">Связи в деньгах</span>
-          <h2>Деньги связаны между собой</h2>
-          <p class="lead">
-            Доходы, расходы и сбережения — не отдельные темы, а одна формула.
-            Если ты тратишь меньше, у тебя остаётся больше.
-          </p>
-        </div>
+        <h2>Из чего складываются ваши финансы</h2>
+        <p class="lead">Доходы, расходы и сбережения — не отдельные темы, а одна формула.</p>
 
         <div class="formula">
           <a class="formula-card" href="budgettemirnator.html">
             <h3>Доходы <span class="formula-icon">+</span></h3>
             <span class="amount">40 000 ₸</span>
-            <p class="muted">Карманные деньги, подработка и подарки.</p>
-            <span class="link-more">Как считают доходы →</span>
+            <p class="muted">Карманные деньги и подработка.</p>
+            <span class="link-more">стр. «Бюджет» →</span>
           </a>
 
-          <div class="formula-op">−</div>
+          <span class="formula-op">−</span>
 
           <a class="formula-card" href="budgettemirnator.html">
             <h3>Расходы <span class="formula-icon">−</span></h3>
             <span class="amount">32 000 ₸</span>
-            <p class="muted">Еда, транспорт, связь и развлечения.</p>
-            <span class="link-more">Как считать расходы →</span>
+            <p class="muted">Еда, транспорт, связь, развлечения.</p>
+            <span class="link-more">стр. «Бюджет» →</span>
           </a>
 
-          <div class="formula-op">=</div>
+          <span class="formula-op">=</span>
 
           <a class="formula-card" href="savingstemirnator.html">
             <h3>Сбережения <span class="formula-icon">✓</span></h3>
             <span class="amount">8 000 ₸</span>
-            <p class="muted">То, что осталось и работает на твою цель.</p>
-            <span class="link-more">Перейти к сбережениям →</span>
+            <p class="muted">Деньги, отложенные на цель.</p>
+            <span class="link-more">стр. «Сбережения» →</span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- Совет: один короткий текст -->
-    <section class="section section--tight">
-      <div class="container">
-        <div class="tip">
-          <div class="tip-icon">★</div>
-          <div>
-            <span class="tip-label">Совет недели</span>
-            <p class="tip-text">Записывай каждую трату каждый день. Так ты увидишь, куда уходят деньги.</p>
+    <!-- 4 и 5. Совет недели и мини-тест стоят рядом -->
+    <section class="section">
+      <div class="container grid-2 grid-start">
+
+        <div class="panel">
+          <h2>Совет недели</h2>
+          <p>
+            Записывай каждую трату в день покупки. Через неделю ты увидишь,
+            куда уходят деньги, и сможешь уменьшить лишние расходы.
+          </p>
+          <p class="muted">
+            Начни с простого: блокнот в телефоне и одна строка на покупку.
+          </p>
+        </div>
+
+        <div class="panel" id="quiz">
+          <h2>Проверь себя: мини-тест</h2>
+          <p class="muted">Пять вопросов. Нажми на вопрос — ответ откроется.</p>
+          <div class="faq">
+            <details>
+              <summary>Вопрос 1. Ты получил 10 000 ₸. Что сделать сначала?</summary>
+              <p>Отложить часть и расписать траты. Так деньги останутся под контролем.</p>
+            </details>
+            <details>
+              <summary>Вопрос 2. Сколько ты тратишь за неделю?</summary>
+              <p>Записывай траты каждый день. Через неделю ты увидишь точную сумму.</p>
+            </details>
+            <details>
+              <summary>Вопрос 3. Что такое сбережения?</summary>
+              <p>Деньги, которые остались после расходов и отложены на цель.</p>
+            </details>
+            <details>
+              <summary>Вопрос 4. Правило 50/30/20 — это что?</summary>
+              <p>Доли бюджета: 50% нужное, 30% желания, 20% сбережения.</p>
+            </details>
+            <details>
+              <summary>Вопрос 5. Как поставить цель накоплений?</summary>
+              <p>Назови вещь, её цену и срок. Без цены и срока цель не работает.</p>
+            </details>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Самопроверка: вопросы раскрываются без JavaScript -->
-    <section class="section section--mint" id="quiz">
-      <div class="container">
-        <div class="center">
-          <span class="eyebrow">Проверь себя</span>
-          <h2>Мини-тест из пяти вопросов</h2>
-          <p class="lead">Сначала ответь сам, потом открой ответ и сравни.</p>
-        </div>
-
-        <div class="faq">
-          <details>
-            <summary>Ты получил 10 000 ₸. Что сделать сначала?</summary>
-            <p>Отложить часть и расписать траты. Так деньги останутся под контролем.</p>
-          </details>
-          <details>
-            <summary>Знаешь ли ты, сколько тратишь за неделю?</summary>
-            <p>Записывай траты каждый день. Через неделю ты увидишь точную сумму.</p>
-          </details>
-          <details>
-            <summary>Что такое сбережения?</summary>
-            <p>Деньги, которые остались после расходов и отложены на цель.</p>
-          </details>
-          <details>
-            <summary>Правило 50/30/20 — это что?</summary>
-            <p>Доли бюджета: 50% нужное, 30% желания, 20% сбережения.</p>
-          </details>
-          <details>
-            <summary>Как поставить цель накоплений?</summary>
-            <p>Назови вещь, её цену и срок. Без цены и срока цель не работает.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- Призыв: связь с другими страницами -->
-    <section class="section">
-      <div class="container center">
-        <span class="eyebrow">Следующий шаг</span>
-        <h2>Начни с одного шага сегодня</h2>
-        <p class="lead">
-          Составь бюджет на месяц, а потом отложи то, что осталось.
-          Если появятся вопросы, задай их нашему консультанту.
-        </p>
-        <div class="btn-row center">
-          <a class="btn btn--primary" href="budgettemirnator.html">Составить бюджет</a>
-          <a class="btn btn--dark" href="contacttemirnator.html">Задать вопрос</a>
-        </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Подвал: одинаковый на всех пяти страницах -->
+  <!-- 6. Подвал: одинаковый на всех пяти страницах -->
   <footer class="site-footer">
-    <div class="container footer-grid">
+    <div class="container footer-inner">
       <div>
-        <a class="logo" href="index.html">
-          <span class="logo-mark">Q</span>
-          <span class="logo-text">Qadam <b>Finance</b></span>
-        </a>
+        <p class="footer-logo">Qadam Finance</p>
         <p class="slogan">Твой шаг к успеху</p>
-        <p>Учим подростков и молодёжь обращаться с деньгами простым языком.</p>
-        <div class="socials">
-          <a href="https://instagram.com/qadam.finance" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://t.me/qadamfinance" target="_blank" rel="noopener">Telegram</a>
-          <a href="https://youtube.com/@qadamfinance" target="_blank" rel="noopener">YouTube</a>
-        </div>
-      </div>
-      <div>
-        <h3>Меню</h3>
-        <ul class="footer-menu">
-          <li><a href="index.html">Главная</a></li>
-          <li><a href="abouttemirnator.html">О компании</a></li>
-          <li><a href="budgettemirnator.html">Бюджет</a></li>
-          <li><a href="savingstemirnator.html">Сбережения</a></li>
-          <li><a href="contacttemirnator.html">Контакты</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Контакты</h3>
-        <p><a href="mailto:hello@qadamfinance.kz">hello@qadamfinance.kz</a></p>
-        <p><a href="tel:+77001234567">+7 700 123 45 67</a></p>
         <p>Алматы, ул. Абая, 15</p>
+        <p><a href="mailto:hello@qadamfinance.kz">hello@qadamfinance.kz</a></p>
       </div>
+      <nav class="footer-nav">
+        <a href="index.html">Главная</a>
+        <a href="abouttemirnator.html">О компании</a>
+        <a href="budgettemirnator.html">Бюджет</a>
+        <a href="savingstemirnator.html">Сбережения</a>
+        <a href="contacttemirnator.html">Контакты</a>
+      </nav>
+      <p class="footer-social">
+        <a href="https://instagram.com/qadam.finance">Instagram</a>
+        <a href="https://t.me/qadamfinance">Telegram</a>
+        <a href="https://youtube.com/@qadamfinance">YouTube</a>
+      </p>
     </div>
-    <div class="container footer-bottom">
-      <span>© 2026 Qadam Finance. Учебный проект, 9G.</span>
-      <span>Сделано с заботой о твоих деньгах</span>
-    </div>
+    <div class="container footer-bottom">© 2026 Qadam Finance. Учебный проект, 9G.</div>
   </footer>
 
 </body>
