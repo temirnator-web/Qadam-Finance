@@ -157,8 +157,6 @@ main p a, main li a, .formula-card { text-decoration: none; }
 /* Две колонки, выровнены по верхнему краю (когда высота разная) */
 .grid-start { align-items: start; }
 
-/* Две колонки одинаковой высоты: блоки тянутся на всю строку */
-.grid-stretch { align-items: stretch; }
 
 /* Светлая коробка: совет, тест, калькулятор, шаги */
 .panel {
@@ -422,7 +420,6 @@ tfoot td { font-weight: 700; background: var(--panel); border-bottom: 0; }
   .main-nav { justify-content: center; }
   .main-nav a { padding: 6px 9px; font-size: 14px; }
   .formula-op { display: none; }
-  .grid-stretch { align-items: start; }
   .member img { aspect-ratio: 4 / 3; }
   th, td { padding: 8px 6px; }
   table { font-size: 12px; }
