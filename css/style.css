@@ -42,6 +42,9 @@ a:hover { color: #d9e8ee; }
 
 img { display: block; max-width: 100%; height: auto; }
 
+/* Атрибут hidden прячет блок: его ставит и снимает скрипт */
+[hidden] { display: none !important; }
+
 ul, ol { margin: 0 0 16px; padding-left: 22px; }
 li { margin-bottom: 6px; }
 
@@ -246,7 +249,9 @@ main p a, main li a, .formula-card { text-decoration: none; }
 /* Знаки «−» и «=» между карточками */
 .formula-op { font-size: 28px; font-weight: 700; color: #fff; }
 
-/* ---- 7. Мини-тест и частые вопросы (без JavaScript) ---- */
+/* ---- 7. Мини-тест и частые вопросы: раскрывающиеся блоки ---- */
+.faq { margin-top: 16px; }
+
 .faq details {
   background: var(--panel-2);
   border-radius: 6px;
